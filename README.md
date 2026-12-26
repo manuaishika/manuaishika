@@ -1,5 +1,5 @@
 - hi!
-- building fun stuff and exploring impactful areas of ai concurrently. 
+- i like to build fun products and talk/research about ai safety.  
 
 
 <!---
